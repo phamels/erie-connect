@@ -30,7 +30,7 @@ class ErieConnect(object):
         self._auth = auth
         self._device = device
         self._base_url = base_url
-        self._api = f"{self._base_url}v1"
+        self._api = "v1"
         self._session = Session()
         self._session.verify = False
         self._debugmode = debug

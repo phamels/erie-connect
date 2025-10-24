@@ -1,0 +1,36 @@
+Metadata-Version: 2.4
+Name: erie_connect
+Version: 0.5
+Summary: Unofficial Erie Connect cloud client to retrieve data from Erie and Van Marcke water softener
+Home-page: https://git.netabuse.net/phamels/erie-connect
+Author: Pieter Hamels
+Author-email: pieter@hamels.be
+License: MIT
+Classifier: Development Status :: 2 - Alpha
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Programming Language :: Python
+Classifier: Programming Language :: Python :: 3.5
+Classifier: Programming Language :: Python :: 3.6
+Classifier: Programming Language :: Python :: 3.7
+Classifier: Programming Language :: Python :: 3.8
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
+Classifier: Programming Language :: Python :: 3.13
+License-File: LICENSE
+Requires-Dist: requests>=2.23.0
+Requires-Dist: simplejson>=3.17.0
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: description
+Dynamic: home-page
+Dynamic: license
+Dynamic: license-file
+Dynamic: requires-dist
+Dynamic: summary
+
+# Erie Cloud Connector for Python
+
+works with Van Marcke softeners as well by defining the base_url
